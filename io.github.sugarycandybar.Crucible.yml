@@ -19,8 +19,8 @@ modules:
       - install -Dm755 stress-ng /app/bin/stress-ng
     sources:
       - type: archive
-        url: https://github.com/ColinIanKing/stress-ng/archive/refs/tags/V0.22.02.tar.gz
-        sha256: 860004ce7484311b3296fc52796fbbc34dfb7f644a769bbd4e03935b7a1b0ccb
+        url: https://api.github.com/repos/ColinIanKing/stress-ng/tarball/V0.22.03
+        sha256: 344720dc766a6523194859f71231e52d27961ea747b9e237843f1db8baa165da
         x-checker-data:
           type: json
           url: https://api.github.com/repos/ColinIanKing/stress-ng/releases/latest
